@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:I[5231,[],""]
+3:"static/chunks/app/error-1bb6bcc80220c311.js"
+4:I[4723,["39","$3"],"default"]
+5:I[2307,[],""]
+6:"static/chunks/934-1ba05c6928b3c14c.js"
+7:"static/chunks/395-c70fe75c060574ed.js"
+8:"static/chunks/195-fca45568ca53a747.js"
+9:"static/chunks/919-adba8dad1b14f381.js"
+a:"static/chunks/app/(public)/page-b1ed6e2b26722228.js"
+b:I[2934,["934","$6","395","$7","195","$8","919","$9","359","$a"],""]
+d:"static/chunks/app/crm/error-5ce1f3dfc903f1e9.js"
+e:I[1106,["46","$d"],"default"]
+10:"$Sreact.suspense"
+11:"static/chunks/424-c5ac865635b7ad5b.js"
+12:"static/chunks/521-0fd8cc777e9bb441.js"
+13:"static/chunks/app/crm/page-8ccabe7585597df1.js"
+14:I[8134,["934","$6","395","$7","424","$11","521","$12","21","$13"],"default"]
+15:I[1862,[],"OutletBoundary"]
+17:"ViewportBoundary"
+18:I[1862,[],"$17"]
+1a:"MetadataBoundary"
+1b:I[1862,[],"$1a"]
+1d:I[3013,[],"default",1]
+:HL["/petrov-service-os-demo/_next/static/css/679b557464bc2cee.css","style"]
+:HL["/petrov-service-os-demo/_next/static/css/71d2c51974a62cf8.css","style"]
+:HL["/petrov-service-os-demo/_next/static/css/6a6384c09f2e52b1.css","style"]
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$10",null,{"fallback":["$","p",null,{"role":"status","children":"Открываем демоверсию CRM…"}],"children":["$","$L14",null,{}]}],[["$","link","0",{"rel":"stylesheet","href":"/petrov-service-os-demo/_next/static/css/6a6384c09f2e52b1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"crm","h":512,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/petrov-service-os-demo/_next/static/css/71d2c51974a62cf8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","div",null,{"className":"crm","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$e","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],"p":false,"v":null},"c":"$Qf"}]]
+0:{"P":null,"c":["","crm",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/petrov-service-os-demo/_next/static/css/679b557464bc2cee.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col justify-center gap-5 p-8","children":[["$","h1",null,{"className":"text-4xl font-semibold","children":"Страница не найдена"}],["$","p",null,{"children":"Проверьте адрес или перейдите к услугам мастерской."}],["$","$Lb",null,{"className":"w-fit underline underline-offset-4","href":"/","children":"На главную"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dB4f5kdtpC066daOs0m6s"}
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1e:I[2707,[],"IconMark"]
+16:null
+1c:[["$","title","0",{"children":"Рабочее пространство · PETROV SERVICE OS · ПетровДетейлинг"}],["$","meta","1",{"name":"description","content":"Автостёкла и детейлинг в Серове с 2002 года. Подбор стекла, ремонт сколов, тонировка, защита кузова и уход за автомобилем."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/petrov-service-os-demo/media/petrov-symbol.png","type":"image/png","sizes":"96x96"}],["$","$L1e","4",{}]]

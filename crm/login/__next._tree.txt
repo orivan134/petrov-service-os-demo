@@ -1,0 +1,6 @@
+:HL["/petrov-service-os-demo/_next/static/css/679b557464bc2cee.css","style"]
+:HL["/petrov-service-os-demo/_next/static/css/71d2c51974a62cf8.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"login","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"crm","h":96,"c":"$Q2"}]]
+0:{"b":"dB4f5kdtpC066daOs0m6s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

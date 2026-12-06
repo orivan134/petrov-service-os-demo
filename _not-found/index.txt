@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[5231,[],""]
+3:"static/chunks/app/error-1bb6bcc80220c311.js"
+4:I[4723,["39","$3"],"default"]
+5:I[2307,[],""]
+6:"static/chunks/934-1ba05c6928b3c14c.js"
+7:"static/chunks/395-c70fe75c060574ed.js"
+8:"static/chunks/195-fca45568ca53a747.js"
+9:"static/chunks/919-adba8dad1b14f381.js"
+a:"static/chunks/app/(public)/page-b1ed6e2b26722228.js"
+b:I[2934,["934","$6","395","$7","195","$8","919","$9","359","$a"],""]
+f:I[1862,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[1862,[],"$12"]
+15:"MetadataBoundary"
+16:I[1862,[],"$15"]
+18:I[3013,[],"default",1]
+:HL["/petrov-service-os-demo/_next/static/css/679b557464bc2cee.css","style"]
+d:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col justify-center gap-5 p-8","children":[["$","h1",null,{"className":"text-4xl font-semibold","children":"Страница не найдена"}],["$","p",null,{"children":"Проверьте адрес или перейдите к услугам мастерской."}],["$","$Lb",null,{"className":"w-fit underline underline-offset-4","href":"/","children":"На главную"}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/petrov-service-os-demo/_next/static/css/679b557464bc2cee.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col justify-center gap-5 p-8","children":[["$","h1",null,{"className":"text-4xl font-semibold","children":"Страница не найдена"}],["$","p",null,{"children":"Проверьте адрес или перейдите к услугам мастерской."}],["$","$Lb",null,{"className":"w-fit underline underline-offset-4","href":"/","children":"На главную"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dB4f5kdtpC066daOs0m6s"}
+d:C
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+19:I[2707,[],"IconMark"]
+11:null
+17:[["$","title","0",{"children":"ПетровДетейлинг · Серов"}],["$","meta","1",{"name":"description","content":"Автостёкла и детейлинг в Серове с 2002 года. Подбор стекла, ремонт сколов, тонировка, защита кузова и уход за автомобилем."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/petrov-service-os-demo/media/petrov-symbol.png","type":"image/png","sizes":"96x96"}],["$","$L19","4",{}]]
